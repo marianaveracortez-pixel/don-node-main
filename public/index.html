@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don Node</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+    <div class="container mt-5">
+
+        <div class="card shadow p-4">
+            
+            <h1 class="text-center mb-4 text-primary">
+                🍕 Formulario de Pedido
+            </h1>
+
+            <form action="/pedido" method="POST">
+
+                <!-- Nombre -->
+                <div class="mb-3">
+                    <label for="fname" class="form-label">
+                        Nombre:
+                    </label>
+                    <input 
+                        type="text" 
+                        id="fname" 
+                        name="cliente" 
+                        class="form-control"
+                        placeholder="Ingrese su nombre"
+                        required
+                    >
+                </div>
+
+                <!-- Tamaño -->
+                <h3 class="mt-4">Tamaño de Pizza</h3>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="tamano" value="Chica" checked>
+                    <label class="form-check-label">Chica</label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="tamano" value="Mediana">
+                    <label class="form-check-label">Mediana</label>
+                </div>
+
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="tamano" value="Grande">
+                    <label class="form-check-label">Grande</label>
+                </div>
+
+                <!-- Ingredientes -->
+                <h3 class="mt-4">Ingredientes</h3>
+
+                <div class="row">
+
+                    <div class="col-md-6">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" name="ingredientes" value="Jamón">
+                            <label class="form-check-label">Jamón</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" name="ingredientes" value="Queso extra">
+                            <label class="form-check-label">Queso extra</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" name="ingredientes" value="Champiñones">
+                            <label class="form-check-label">Champiñones</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" name="ingredientes" value="Aceitunas">
+                            <label class="form-check-label">Aceitunas</label>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" name="ingredientes" value="Cebolla">
+                            <label class="form-check-label">Cebolla</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" name="ingredientes" value="Pimentón">
+                            <label class="form-check-label">Pimentón</label>
+                        </div>
+
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" name="ingredientes" value="Tocino">
+                            <label class="form-check-label">Tocino</label>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Cantidad -->
+                <div class="mt-4 mb-3">
+                    <label class="form-label">
+                        Cantidad de Pizzas
+                    </label>
+
+                    <input 
+                        type="number" 
+                        name="cantidad" 
+                        min="1" 
+                        value="1" 
+                        class="form-control w-25"
+                        required
+                    >
+                </div>
+
+                <!-- Botón -->
+                <button type="submit" class="btn btn-primary w-100">
+                    Registrar Pedido
+                </button>
+
+            </form>
+
+            <!-- Link -->
+            <div class="text-center mt-4">
+                <a href="/pedidos" class="btn btn-outline-secondary">
+                    Ver Lista de Pedidos
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
